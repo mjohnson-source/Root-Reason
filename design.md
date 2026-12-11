@@ -421,7 +421,62 @@ Each component below exists in `site/styles.css`. The class names and their stat
 
 ---
 
-## 9. Voice
+## 9. Cover art
+
+Ten illustrated plates from the client's cover set: gold linework on a dark navy field, each grown from the same root system. They are the illustrated counterpart to the logo. Use them on covers, section openers, slides and print, one plate per surface.
+
+**Files** live in `site/assets/cover-art/`, in three variants that share each plate's canvas, so they line up exactly:
+
+| Variant | Path | Use |
+|---|---|---|
+| Original navy | `original-navy/<slug>.png` | The default. The artwork pixel for pixel, on its own navy field |
+| Transparent | `transparent/<slug>.png` | Gold detail only, for layering over a navy surface of your own |
+| Motion layers | `motion-layers/<slug>/upper.png` and `roots.png` | Two layers for animation: the symbol above, the roots below. Four plates only |
+
+`preview.png` in the same folder shows all ten together, and `USAGE.txt` holds the client's notes on the files.
+
+### The plates
+
+| Plate | Slug | Native size (px) | Motif | Motion layers |
+|---|---|---|---|---|
+| Root Light | `root-light` | 389 × 347 | A half sun on the horizon with rays, over roots. The plate the logo comes from | Yes |
+| Rooted Compass | `rooted-compass` | 326 × 417 | A compass star inside concentric rings | Yes |
+| Tree of Discernment | `tree-of-discernment` | 369 × 431 | A leafed tree above a half-lit moon | Yes |
+| Rooted Horizon | `rooted-horizon` | 321 × 363 | A star at the centre of a full burst of rays | No |
+| Rooted Pen | `rooted-pen` | 377 × 390 | A fountain pen nib between laurel sprigs | No |
+| Studio Constellation | `studio-constellation` | 482 × 508 | Five linked roundels (mind, document, books, gear, shield) | No |
+| Document Collection | `document-collection` | 449 × 474 | Three overlapping documents, one with a compass star | No |
+| Drafting Table | `drafting-table` | 371 × 474 | A drafting sheet with charts, and a pen | No |
+| Book and Compass | `book-and-compass` | 333 × 345 | An open book under a drafting compass | No |
+| Celestial Seal | `celestial-seal` | 361 × 367 | A four-point star inside a ring of rays | Yes |
+
+### Rules
+- **Size.** The plates are small (about 320 to 480px wide). Show them at their native size or smaller. Upscaling adds no detail, so for a full-page cover, a slide background or print, ask the client for the original artwork rather than enlarging a plate.
+- **Field colour.** The plates' navy is darker than the site's: about `#020F20`, against `--color-navy` `#0D1B2A`. Don't drop an original navy plate onto a `--color-navy` field, because the edge of the plate shows. Either:
+  - place the transparent plate on `--color-navy`; or
+  - set the original navy plate inside a gold hairline frame or an `.arch`, so the change of field reads as deliberate.
+- **Transparent plates** are made for a dark field. On ivory or parchment the gold loses contrast and the edges look rough, so don't use them on light surfaces.
+- **One plate at a time.** One plate per cover, slide or section. Don't tile them into an icon grid; the full set appears together only on a contents or index page.
+- **Match the plate to the moment:**
+  - Root Light: the opening, welcome and title cover.
+  - Rooted Compass, Book and Compass: direction, purpose, the question at the centre of a gathering.
+  - Tree of Discernment: reflection, choices, the conversation itself.
+  - Rooted Horizon, Celestial Seal: closings, commitments, a new season.
+  - Rooted Pen, Document Collection, Drafting Table: writing, the take-home materials, planning.
+  - Studio Constellation: how the studio and its facilitators work together.
+- **Don't recolour them,** crop through the roots, or add jewel tones inside a plate. The roots are what ties the set to the logo.
+
+### Animating a plate
+- Stack `upper.png` and `roots.png` at the same coordinates and reveal each with a mask or `clip-path`, as the logo animation does (section 6): the symbol first, then the roots growing outward.
+- The split falls where the trunk meets the roots. The layers are not separated further, so individual branches and rays can't be animated on their own; that would need the client's original layered illustration.
+- Play it once, on a navy field. Under reduced motion, show the finished plate.
+
+### Source
+The plates come from the illustrated covers in the client's optimised PDF: Root Light p. 1, Rooted Compass p. 5, Tree of Discernment p. 10, Rooted Horizon p. 20, Rooted Pen p. 29, Studio Constellation p. 34, Document Collection p. 47, Drafting Table p. 53, Book and Compass p. 61, Celestial Seal p. 65.
+
+---
+
+## 10. Voice
 
 - Reflective, not vague.
 - Warm, not sentimental.
@@ -442,7 +497,7 @@ Each component below exists in `site/styles.css`. The class names and their stat
 
 ---
 
-## 10. Accessibility baseline
+## 11. Accessibility baseline
 
 Every asset must meet:
 - WCAG 2.2 AA contrast, using the pairs in section 2.
@@ -457,7 +512,7 @@ Every asset must meet:
 
 ---
 
-## 11. Adopting this in the Base44 app
+## 12. Adopting this in the Base44 app
 
 Only do this when the client asks. Until then, the Base44 app stays as it is.
 
