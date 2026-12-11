@@ -39,7 +39,7 @@ Read this first in a new session, then `.hallmark/brand-spec.md`.
 
 ## Suggested next steps
 - **`design.md` is written** (repo root): the portable design system for the Base44 app and other assets. Keep it in step with `site/styles.css`.
-- **Cover art** (ten illustrated plates from the client) is documented in `design.md` section 9. The files live in `site/assets/cover-art/`, with 8K upscales in `site/assets/cover-art/8k/`.
+- **Cover art** (ten illustrated plates from the client) is documented in `design.md` section 9. The files live in `site/assets/cover-art/`.
 - Swap in the board and the photos as they arrive.
 
 ## Tools in the repo

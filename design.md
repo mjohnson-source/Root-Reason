@@ -433,9 +433,7 @@ Ten illustrated plates from the client's cover set: gold linework on a dark navy
 | Transparent | `transparent/<slug>.png` | Gold detail only, for layering over a navy surface of your own |
 | Motion layers | `motion-layers/<slug>/upper.png` and `roots.png` | Two layers for animation: the symbol above, the roots below. Four plates only |
 
-`preview.png` in the same folder shows all ten together.
-
-**Upscaled copies** go in a parallel tree, `site/assets/cover-art/8k/`, with the same subfolders and file names. Not every plate will have one.
+`preview.png` in the same folder shows all ten together, and `USAGE.txt` holds the client's notes on the files.
 
 ### The plates
 
@@ -453,7 +451,7 @@ Ten illustrated plates from the client's cover set: gold linework on a dark navy
 | Celestial Seal | `celestial-seal` | 361 × 367 | A four-point star inside a ring of rays | Yes |
 
 ### Rules
-- **Size.** The originals are small. Show them at their native size or smaller. For anything larger, such as a full-page cover, a slide background or print, use the plate's copy in `8k/`. If a plate has no 8K copy, don't scale it up; pick another plate or ask for one.
+- **Size.** The plates are small (about 320 to 480px wide). Show them at their native size or smaller. Upscaling adds no detail, so for a full-page cover, a slide background or print, ask the client for the original artwork rather than enlarging a plate.
 - **Field colour.** The plates' navy is darker than the site's: about `#020F20`, against `--color-navy` `#0D1B2A`. Don't drop an original navy plate onto a `--color-navy` field, because the edge of the plate shows. Either:
   - place the transparent plate on `--color-navy`; or
   - set the original navy plate inside a gold hairline frame or an `.arch`, so the change of field reads as deliberate.
