@@ -50,7 +50,9 @@ Never make AI the hero. Never lead with aesthetics before identity. Never call i
 - The New Year vision boarding gathering is one illustrative example; its winter palette and the "This is the Year of the Extra Chair" board belong to that example only.
 - Hero: "What brings your people together?" Primary action "Plan a gathering", secondary "Explore a sample gathering".
 - Inquiry email: rootandreasoninfo@gmail.com
-- Build target: this GitHub repo (the client said to ignore the Base44 project).
+- Build target: this GitHub repo. It is a new asset that sets the direction for every associated asset, including the existing
+  Base44 participant app ("Root & Reason | The Experience"), which follows later. Do not edit the Base44 app now.
+- Lock the finished system as a portable design.md so the other assets can adopt it.
 
 ## Pending
 - The client's final site copy (coming next).
