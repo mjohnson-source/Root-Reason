@@ -13,9 +13,10 @@
     setPreference(key);
     const plan = document.getElementById('plan');
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    plan.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    if (window.__lenis && !reduce) window.__lenis.scrollTo(plan, { duration: 1.4 });
+    else plan.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
     history.replaceState(null, '', key ? `?host=${key}#plan` : '#plan');
-    setTimeout(() => form?.querySelector('#f-name')?.focus({ preventScroll: true }), reduce ? 0 : 450);
+    setTimeout(() => form?.querySelector('#f-name')?.focus({ preventScroll: true }), reduce ? 0 : 1450);
   };
   document.querySelectorAll('[data-plan]').forEach((link) => {
     link.addEventListener('click', (e) => { e.preventDefault(); goToPlan(link.dataset.plan || ''); });

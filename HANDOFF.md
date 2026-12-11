@@ -8,6 +8,12 @@ Read this first in a new session, then `.hallmark/brand-spec.md`.
 - **Copy:** the client's own, used verbatim. Do not rewrite it without asking.
 - **This site sets the direction for every Root & Reason asset,** including the existing Base44 app "Root & Reason | The Experience". Do not edit the Base44 app unless the client asks.
 
+## 2026-12 redesign (depth and motion)
+- New hero: Noto Serif Display headline, a generated celestial field turning behind the animated emblem, a looping light video, pointer tilt and scroll depth. Motion in `site/motion.js` (GSAP + Lenis from `site/vendor/`). See design.md section 6.
+- Generated with Artlist (2,225 credits, approved by the client): `site/assets/hero/` (sky, roots, light loop), five HD plates in `site/assets/cover-art/hd/`, two photographs in `site/assets/photos/` that replace the Wikimedia stand-ins.
+- The sample section now shows the Base44 participant app as "The companion app", a six-phase timeline that links to the published app. **That copy is a draft and needs the client's approval.** The phases come from the app itself (read only; the app was not changed).
+- The client also sent `Root-and-Reason-Individual-PNGs.zip`: the same ten plates at the same size, plus four jewel-tone roundels (Excavate, Name, Refine, Apply, 192px) and a Studio-Logo lockup. Not used yet.
+
 ## Brand and design
 - Governing source: the client's *Root & Reason Digital Style Guide* (Grimoire Refined). Its rules are summarised in `.hallmark/brand-spec.md`.
 - Palette triad: Deep Navy `#0D1B2A`, Warm Ivory `#F6F3EC`, Soft Gold `#C8A96A`. Noto Serif headings, Inter body.
@@ -24,13 +30,13 @@ Read this first in a new session, then `.hallmark/brand-spec.md`.
 - axe: no violations at 390 and 1440.
 - Form: errors beside fields; a failed send keeps entries; one inquiry per send while in flight; confirmation only after a 200.
 - No sideways scroll at 200% zoom; reduced motion and scripting off both work.
-- Not verified: real Netlify delivery to the inbox, and the Wikimedia photos (the sandbox blocks that host).
+- Not verified: real Netlify delivery to the inbox, and the companion app link (the sandbox blocks the base44.app host, so the app was read from its source, not seen).
 
 ## Waiting on the client
 1. **The "This is the Year of the Extra Chair" board image,** high resolution. Then:
    - Put the image inside the `data-slot="board"` slot.
    - Set `data-full` on the "View the sample board" button; that enables the viewer.
-2. **Stock photographs** to replace the two Wikimedia stand-ins in `data-slot="experience"` and `data-slot="about"`. Update the footer photo credits to match.
+2. **The studio's own photographs**, if wanted, to replace the two generated ones in `data-slot="experience"` and `data-slot="about"`.
 3. **Netlify setup:**
    - Turn on form detection.
    - Add an email notification to rootandreasoninfo@gmail.com.
@@ -46,7 +52,7 @@ Read this first in a new session, then `.hallmark/brand-spec.md`.
 - **Skills** in `.claude/skills/`: `hallmark` (design and lint), `ui-ux-pro-max` (reference), `motion` (Motion AI Kit).
 - **Agent** in `.claude/agents/`: `motion-reviewer`.
 - **Motion MCP server** in `.mcp.json` (`https://mcp.motion.dev`). Claude Code asks once to trust it. It should connect in a new session; it was blocked mid-session in the last one.
-- **Animation packages:** `motion`, `gsap` (3.15.1, pinned; includes every plugin, such as ScrollTrigger and SplitText) and `lenis` (1.3.30, pinned; smooth scrolling, from darkroomengineering/lenis) in `package.json`. The site uses none of them yet. The site has no bundler, so to use one, copy the needed files from its `node_modules/<package>/dist/` folder into `site/` (or load them from a CDN at the exact version).
+- **Animation packages:** `motion`, `gsap` (3.15.1, pinned; includes every plugin, such as ScrollTrigger and SplitText) and `lenis` (1.3.30, pinned) in `package.json`. The site uses GSAP, ScrollTrigger, SplitText and Lenis, copied into `site/vendor/`. The site has no bundler, so to use one, copy the needed files from its `node_modules/<package>/dist/` folder into `site/` (or load them from a CDN at the exact version).
 - **Running the Hallmark render checks in the cloud container:**
   - Install `puppeteer-core` in the scratchpad and point `HALLMARK_PUPPETEER` at it.
   - Point `CHROME_PATH` at a wrapper that runs `/opt/pw-browsers/chromium-1243/chrome-linux64/chrome --no-sandbox`.
