@@ -60,9 +60,9 @@ function App() {
               </div>
             </div>
             <div className="roles">
-              <article><span className="role-number">01 / THE HOST</span><h3>You bring<br />the people.</h3><p>Start with your group, your occasion, or simply a feeling about what you want to make room for.</p></article>
-              <article><span className="role-number">02 / THE STUDIO</span><h3>We shape<br />the experience.</h3><p>Together, we find the questions and activities that feel right for your gathering and its purpose.</p></article>
-              <article><span className="role-number">03 / THE FACILITATOR</span><h3>We guide<br />the room.</h3><p>A Root &amp; Reason facilitator leads the conversation and activities, so you can be present with your people.</p></article>
+              <article><span className="role-number">01 / THE HOST</span><h3>You bring<br />{' '}the people.</h3><p>Start with your group, your occasion, or simply a feeling about what you want to make room for.</p></article>
+              <article><span className="role-number">02 / THE STUDIO</span><h3>We shape<br />{' '}the experience.</h3><p>Together, we find the questions and activities that feel right for your gathering and its purpose.</p></article>
+              <article><span className="role-number">03 / THE FACILITATOR</span><h3>We guide<br />{' '}the room.</h3><p>A Root &amp; Reason facilitator leads the conversation and activities, so you can be present with your people.</p></article>
             </div>
           </div>
         </section>
