@@ -4,7 +4,7 @@ Read this first in a new session, then `.hallmark/brand-spec.md`.
 
 ## Where things stand
 - **Branch:** pull request #2 (`claude/hopeful-mccarthy-ynml96`) is merged into `main`.
-- **Site:** a static one-page site in `site/` (`index.html`, `styles.css`, `app.js`, `thanks/`), published by Netlify from `site/` (`netlify.toml`).
+- **Site:** a static site in `site/`, published by Netlify from `site/` (`netlify.toml`). Since the redesign it is a landing hub (`index.html`) plus four pages: `experience/`, `gathering/`, `about/`, `plan/`, and `thanks/`. Shared files: `styles.css`, `app.js`, `motion.js`.
 - **Copy:** the client's own, used verbatim. Do not rewrite it without asking.
 - **This site sets the direction for every Root & Reason asset,** including the existing Base44 app "Root & Reason | The Experience". Do not edit the Base44 app unless the client asks.
 
@@ -12,6 +12,10 @@ Read this first in a new session, then `.hallmark/brand-spec.md`.
 - New hero: Noto Serif Display headline, a generated celestial field turning behind the animated emblem, a looping light video, pointer tilt and scroll depth. Motion in `site/motion.js` (GSAP + Lenis from `site/vendor/`). See design.md section 6.
 - Generated with Artlist (2,225 credits, approved by the client): `site/assets/hero/` (sky, roots, light loop), five HD plates in `site/assets/cover-art/hd/`, two photographs in `site/assets/photos/` that replace the Wikimedia stand-ins.
 - The sample section now shows the Base44 participant app as "The companion app", a six-phase timeline that links to the published app. **That copy is a draft and needs the client's approval.** The phases come from the app itself (read only; the app was not changed).
+- **Multi-page split (client's request):** the long scroll was too long. The landing page now stands alone: the hero plus four numbered doors. Each page ends with a "Next" band to the following page.
+- **Gathering page animation:** `site/assets/gathering/` holds a 10s draw-on film (the Rooted Horizon plate drawing itself, Kling 4.0) that hands over to an 8s breathing loop (Kling 3.0), as MP4 and WebM, plus the finished still for reduced motion, data saver and no-JS. Logic in `motion.js` block 2b.
+- **Richer photographs** (second Artlist batch, 4,650 credits approved by the client): `gathering-table` (Experience), `card-exchange` (Gathering), `room-dusk` (About), `invitation` (Plan) in `site/assets/photos/`. They are AI-generated; the group photo shows generated people, not real guests. The two older photos were removed.
+- **Vision board:** the client's "This is the Year of the First Envelope" board is in `site/assets/board/` and wired into the gathering page and its viewer.
 - The client also sent `Root-and-Reason-Individual-PNGs.zip`: the same ten plates at the same size, plus four jewel-tone roundels (Excavate, Name, Refine, Apply, 192px) and a Studio-Logo lockup. Not used yet.
 
 ## Brand and design
@@ -33,10 +37,8 @@ Read this first in a new session, then `.hallmark/brand-spec.md`.
 - Not verified: real Netlify delivery to the inbox, and the companion app link (the sandbox blocks the base44.app host, so the app was read from its source, not seen).
 
 ## Waiting on the client
-1. **The "This is the Year of the Extra Chair" board image,** high resolution. Then:
-   - Put the image inside the `data-slot="board"` slot.
-   - Set `data-full` on the "View the sample board" button; that enables the viewer.
-2. **The studio's own photographs**, if wanted, to replace the two generated ones in `data-slot="experience"` and `data-slot="about"`.
+1. **Approval of the companion app timeline copy** on the gathering page (draft).
+2. **The studio's own photographs**, if wanted, to replace the generated ones.
 3. **Netlify setup:**
    - Turn on form detection.
    - Add an email notification to rootandreasoninfo@gmail.com.

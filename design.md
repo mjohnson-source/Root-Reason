@@ -179,7 +179,10 @@ If the target can't use `color-mix` (some app builders and email clients can't),
 | 40rem | Tables restack as rows |
 | 27rem | The nav wordmark hides |
 
-### Section rhythm (the order the site uses)
+### Pages (since 2026-12)
+The landing page (`/`) is the hero alone, with four numbered doors along its foot: The Experience, One gathering up close, About, Plan a gathering. It should fit one screen on a laptop. Every inner page opens with a navy page head (headline left, a plate or photograph right) and closes with an ivory "Next" band linking to the following page, then the navy footer. The gathering page head is full height and plays the draw-on film.
+
+### Section rhythm (within a page)
 1. Navy hero
 2. Ivory
 3. Parchment
@@ -254,6 +257,9 @@ Structure comes from hairlines, not boxes:
 | Turning sky | Celestial field behind the emblem | One turn every 240s, centred on the sun |
 | Parallax in frames | Medallion plates, arched photographs, the sample plate | The art moves inside its frame |
 | Drawing lines | How it works, the companion timeline | A gold line scrubs across with scroll |
+| Gathering film | Gathering page head | The Rooted Horizon plate draws itself (10s video), then cross-fades into an 8s breathing loop; paused off screen. Reduced motion, data saver, no JS or a refused autoplay show the finished still |
+| Doors | Landing page | A gold hairline draws across the top of each door on hover or focus |
+| Next band | Foot of each inner page | The link's gold underline grows and its arrow lengthens on hover |
 | Nav | Sticky | Transparent over the hero, navy glass after 24px, hides while reading down, returns on the way up; a gold hairline shows reading progress |
 
 - **Under `prefers-reduced-motion: reduce`:** `motion.js` stops before any of the above (nav state only), the light video is removed, the sky doesn't turn, the logo shows finished and photographs sit still. Everything is visible at once.
@@ -415,7 +421,9 @@ Each component below exists in `site/styles.css`. The class names and their stat
 - Subtle grain.
 - Always inside an arch, a clean rectangle or a bordered panel.
 
-**On the site now:** two generated documentary-style photographs, faceless by design: hands writing at a table (`assets/photos/writing.webp`) and a table set beneath an arched window with one extra chair (`assets/photos/gathering-room.webp`). Swap in the studio's own photographs when they arrive.
+**On the site now (generated, 2026-12):** a group in conversation around a candlelit table (`assets/photos/gathering-table.webp`, Experience), two hands passing a handwritten card (`card-exchange.webp`, Gathering), a long table under an arched window at dusk (`room-dusk.webp`, About), and an open notebook with a fountain pen and candle on linen (`invitation.webp`, Plan). Each has a 900px copy. Swap in the studio's own photographs when they arrive.
+
+**The sample board:** the client's "This is the Year of the First Envelope" collage (`assets/board/first-envelope.webp`, 4:3). It belongs to the New Year example only.
 
 **Avoid:**
 - Stock poses.
@@ -557,7 +565,7 @@ Only do this when the client asks. Until then, the Base44 app stays as it is.
    - Use navy for the app header and one key moment, such as a welcome or the end of a gathering.
 4. **Controls.** Restyle buttons, inputs, radios and disclosures to the specifications in section 7, including every state.
 5. **Logo.** Use `mark-small` in the header. Use the animated emblem once, on the app's opening screen on navy, and include the reduced-motion fallback.
-6. **Example artwork.** The New Year winter palette and the "Extra Chair" board belong to that one example. Don't use them as app chrome.
+6. **Example artwork.** The New Year winter palette and the "First Envelope" board belong to that one example. Don't use them as app chrome.
 7. **Check before shipping:**
    - Contrast pairs.
    - Focus outlines.

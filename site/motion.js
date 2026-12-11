@@ -33,6 +33,22 @@
     }
   }
 
+  // 2b. The gathering page: the plate draws itself once, then breathes in a loop. Reduced motion keeps the finished still.
+  const film = document.querySelector('.gathering-head__film');
+  if (film && !reduce && !saveData) {
+    const draw = film.querySelector('[data-gathering-draw]');
+    const loop = film.querySelector('[data-gathering-loop]');
+    // If the browser refuses to play, drop back to the finished still.
+    const fallBack = () => film.classList.remove('is-playing', 'is-drawing', 'is-looping');
+    const startLoop = () => { loop.play().then(() => { film.classList.add('is-looping'); film.classList.remove('is-drawing'); }).catch(fallBack); };
+    film.classList.add('is-playing');
+    draw.preload = 'auto'; loop.preload = 'auto';
+    draw.addEventListener('ended', startLoop, { once: true });
+    draw.addEventListener('error', startLoop, { once: true });
+    draw.play().then(() => film.classList.add('is-drawing')).catch(startLoop);
+    new IntersectionObserver(([e]) => { if (!film.classList.contains('is-looping')) return; e.isIntersecting ? loop.play().catch(() => {}) : loop.pause(); }).observe(film);
+  }
+
   const { gsap, ScrollTrigger, SplitText, Lenis } = window;
   if (reduce || !gsap || !ScrollTrigger) {
     addEventListener('scroll', () => onScroll(), { passive: true });
