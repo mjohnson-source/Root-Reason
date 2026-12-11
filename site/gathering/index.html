@@ -86,22 +86,97 @@
       </div>
     </section>
 
-    <section class="on-navy section" id="sample" aria-label="The sample board and the companion app">
+    <section class="on-navy section" id="sample" aria-labelledby="journey-title">
       <div class="container">
 
-        <div class="grid board-feature">
-          <figure class="board-feature__art" id="board" data-rise>
-            <div class="slot slot--board slot--filled" data-slot="board">
-              <img src="/assets/board/first-envelope.webp" srcset="/assets/board/first-envelope-900.webp 900w, /assets/board/first-envelope.webp 1448w" sizes="(min-width: 60rem) 55vw, 92vw" width="1448" height="1086" loading="lazy" decoding="async" alt="A collage vision board titled This is the Year of the First Envelope: a worn red coin purse, coins, a sealed envelope marked First things first, the note I set my own allocation before anything else gets a vote, a to-do card reading This month: list my core bills and set that money aside first, a Baltimore map, a bookshelf, a sunlit empty room and a hammer">
-            </div>
-          </figure>
-          <div class="board-feature__text">
-            <p class="label">Featured sample</p>
-            <p class="artifact-title">This is the Year of the <span class="nowrap">First Envelope</span></p>
-            <p class="board-feature__caption">An illustrative board from the New Year sample gathering.</p>
-            <button class="btn btn--gold" type="button" data-viewer-open="board" data-full="/assets/board/first-envelope.webp" data-caption="This is the Year of the First Envelope. An illustrative board from the New Year sample gathering.">View the sample board</button>
-            <p class="board-feature__other">Your gathering might center on a different question and take an entirely different form. The people and the purpose shape the design.</p>
+        <!-- From the client's Host Call Sheet (2026-12-11). The step copy is the call sheet's own. -->
+        <div class="journey" aria-labelledby="journey-title">
+          <div class="journey__head">
+            <p class="label">The New Year edition</p>
+            <h2 id="journey-title" data-split>From a question worth sitting with to a board they can take home</h2>
+            <p class="journey__intro" data-rise>Gather your people, put on a playlist, and spread the magazines across the table. Root &amp; Reason guides each guest from a question worth sitting with to a board they can take home.</p>
           </div>
+
+          <p class="journey__where" data-rise><span>On each guest’s phone</span></p>
+          <ol class="journey__steps" data-journey>
+            <li class="journey__step">
+              <figure class="phone" data-depth="0.04"><div class="phone__screen"><img src="/assets/experience/phone-words.webp" width="640" height="923" loading="lazy" decoding="async" alt="The companion app screen My emblem: a maker’s sheet reading This is the Year of the First Envelope, the mantra I set my own allocation before anything else gets a vote, what I’m working toward, and a first action"></div></figure>
+              <div class="journey__text">
+                <p class="journey__num" aria-hidden="true">01</p>
+                <h3>Find the words.</h3>
+                <p>A 20–30 minute reflection gives each guest a year statement, a mantra, and a first action.</p>
+              </div>
+            </li>
+            <li class="journey__step">
+              <figure class="phone" data-depth="0.08"><div class="phone__screen"><img src="/assets/experience/phone-images.webp" width="640" height="933" loading="lazy" decoding="async" alt="The companion app screen Anchor motifs, look for these at the table: 1, The Twenty-Four Coin Purse, with prompts such as look for a small worn purse or pouch with soft, used leather texture; 2, The Boxed Move"></div></figure>
+              <div class="journey__text">
+                <p class="journey__num" aria-hidden="true">02</p>
+                <h3>Find the images.</h3>
+                <p>Personal motifs suggest what to look for in the magazines. Here, a worn coin purse stands for trust.</p>
+              </div>
+            </li>
+            <li class="journey__step">
+              <figure class="phone" data-depth="0.12"><div class="phone__screen"><img src="/assets/experience/phone-start.webp" width="640" height="901" loading="lazy" decoding="async" alt="The companion app screen with a sample board layout for the First Envelope, buttons to print or save a PDF and save the board image, and the line Now put the phone down. The table is yours."></div></figure>
+              <div class="journey__text">
+                <p class="journey__num" aria-hidden="true">03</p>
+                <h3>See a starting point.</h3>
+                <p>Guests can save or print the sample layout, then put their phones down and make their own boards.</p>
+              </div>
+            </li>
+          </ol>
+
+          <p class="journey__where" data-rise><span>At the table</span></p>
+          <div class="grid board-feature journey__table">
+            <figure class="board-feature__art" id="board" data-rise>
+              <div class="slot slot--board slot--filled" data-slot="board">
+                <img src="/assets/board/first-envelope.webp" srcset="/assets/board/first-envelope-900.webp 900w, /assets/board/first-envelope.webp 1448w" sizes="(min-width: 60rem) 55vw, 92vw" width="1448" height="1086" loading="lazy" decoding="async" alt="A collage vision board titled This is the Year of the First Envelope: a worn red coin purse, coins, a sealed envelope marked First things first, the note I set my own allocation before anything else gets a vote, a to-do card reading This month: list my core bills and set that money aside first, a Baltimore map, a bookshelf, a sunlit empty room and a hammer">
+              </div>
+            </figure>
+            <div class="board-feature__text">
+              <p class="journey__num" aria-hidden="true">04</p>
+              <h3 class="artifact-title">This is the Year of the <span class="nowrap">First Envelope</span></h3>
+              <p class="board-feature__caption">An illustrative board from the New Year sample gathering.</p>
+              <p class="journey__host">Lead with our digital and print guides or invite a Root &amp; Reason facilitator. Set out magazines, boards, scissors, and glue. Guests craft together and share a first step with a partner.</p>
+              <button class="btn btn--gold" type="button" data-viewer-open="board" data-full="/assets/board/first-envelope.webp" data-caption="This is the Year of the First Envelope. An illustrative board from the New Year sample gathering.">View the sample board</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Heading approved by the client (2026-12-11); the quoted lines come from the app screens and the board -->
+        <div class="threads" aria-labelledby="threads-title">
+          <div class="threads__head">
+            <p class="label">What sets Root &amp; Reason apart</p>
+            <h3 id="threads-title" data-split>Every piece on the board has a reason</h3>
+            <p class="threads__lead" data-rise>By the time someone reaches for a magazine, they have a reason to choose one image over another.</p>
+          </div>
+          <ol class="threads__list" data-threads>
+            <li class="thread">
+              <div class="thread__from">
+                <p class="thread__where">The motif</p>
+                <p class="thread__quote">The Twenty-Four Coin Purse</p>
+                <p class="thread__note">Points to the trust in their own spending they remember having at twenty-four, before waiting crept in.</p>
+              </div>
+              <span class="thread__line" aria-hidden="true"></span>
+              <figure class="thread__to"><img src="/assets/experience/board-purse.webp" width="440" height="330" loading="lazy" decoding="async" alt="On the board: a worn red leather coin purse beside a quarter"></figure>
+            </li>
+            <li class="thread">
+              <div class="thread__from">
+                <p class="thread__where">The mantra</p>
+                <p class="thread__quote">I set my own allocation before anything else gets a vote.</p>
+              </div>
+              <span class="thread__line" aria-hidden="true"></span>
+              <figure class="thread__to"><img src="/assets/experience/board-mantra.webp" width="740" height="220" loading="lazy" decoding="async" alt="On the board: the mantra handwritten on a torn strip of yellow paper"></figure>
+            </li>
+            <li class="thread">
+              <div class="thread__from">
+                <p class="thread__where">The first action</p>
+                <p class="thread__quote">List your core obligations for the coming month and set them as the first allocation before any other spending.</p>
+              </div>
+              <span class="thread__line" aria-hidden="true"></span>
+              <figure class="thread__to"><img src="/assets/experience/board-month.webp" width="440" height="280" loading="lazy" decoding="async" alt="On the board: an index card reading This month: list my core bills and set that money aside first, with a tick"></figure>
+            </li>
+          </ol>
+          <p class="board-feature__other threads__foot" data-rise>Your gathering might center on a different question and take an entirely different form. The people and the purpose shape the design.</p>
         </div>
 
         <!-- Client-approved copy (2026-12-11): the participant app from the New Year sample, shown as one example of an Experience -->

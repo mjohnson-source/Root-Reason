@@ -386,6 +386,9 @@ Each component below exists in `site/styles.css`. The class names and their stat
   - A status line under the button announces progress and errors.
 - **Spam:** a hidden honeypot field (`.hp`).
 
+### Journey (`.journey`, `.phone`) and threads (`.threads`)
+The gathering page shows the sample as a progression from the client's Host Call Sheet: three app screens in CSS phone frames (`assets/experience/phone-*.webp`), stepping down left to right, lead to the First Envelope board as step 04. Below it, `.threads` traces three pieces of the board (motif, mantra, first action) back to the app with a gold connector, using crops of the board (`assets/experience/board-*.webp`). Phones rise in turn and each connector draws on scroll; on hover a phone screen scrolls slowly through its full height.
+
 ### Asset slot (`.slot`)
 - Holds the place of an asset the studio hasn't supplied yet.
 - Looks like: a dashed bronze border on parchment, or navy-2 on navy, with a centred serif title and a short note.
