@@ -1,0 +1,37 @@
+[
+ {
+  "shape": "Conversational FAQ",
+  "theme": "custom (Root & Reason style guide)",
+  "axes": "dark-to-light/roman-serif/warm",
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "colophon block",
+  "imagery": "library photographs as stand-ins, one board slot",
+  "photos": [
+   "Writing_in_a_notebook_with_a_feather_pen",
+   "Dulmen_Alte_Brennerei_attic"
+  ],
+  "entry": "emblem drawn in light",
+  "fingerprint": "navy-hero/emblem/two-ways/table/steps/navy-feature/statement/faq/form",
+  "sections": [
+   "Hero",
+   "Two ways (columns)",
+   "Experience (split + table)",
+   "Steps",
+   "Sample feature (navy)",
+   "About (statement)",
+   "FAQ",
+   "Form",
+   "Footer"
+  ],
+  "signature": "the root-light emblem: horizon, sunrise, roots",
+  "waived": [
+   "80",
+   "81",
+   "39b"
+  ],
+  "prompt": "Root & Reason | The Experience",
+  "date": "2026-12-11",
+  "mode": "build"
+ }
+]
