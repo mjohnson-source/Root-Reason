@@ -3,7 +3,7 @@
 Read this first in a new session, then `.hallmark/brand-spec.md`.
 
 ## Where things stand
-- **Branch:** `claude/hopeful-mccarthy-ynml96`, open as pull request #2 on `mjohnson-source/Root-Reason`. Not merged.
+- **Branch:** pull request #2 (`claude/hopeful-mccarthy-ynml96`) is merged into `main`.
 - **Site:** a static one-page site in `site/` (`index.html`, `styles.css`, `app.js`, `thanks/`), published by Netlify from `site/` (`netlify.toml`).
 - **Copy:** the client's own, used verbatim. Do not rewrite it without asking.
 - **This site sets the direction for every Root & Reason asset,** including the existing Base44 app "Root & Reason | The Experience". Do not edit the Base44 app unless the client asks.
@@ -38,14 +38,14 @@ Read this first in a new session, then `.hallmark/brand-spec.md`.
 4. **Confirm the one added line:** the form hint "If you are still working that out, say so. That is a fine place to begin."
 
 ## Suggested next steps
-- **Write `design.md`:** the portable design system (tokens, type, spacing, the logo animation, components) for the Base44 app and other assets to adopt.
+- **`design.md` is written** (repo root): the portable design system for the Base44 app and other assets. Keep it in step with `site/styles.css`.
 - Swap in the board and the photos as they arrive.
 
 ## Tools in the repo
 - **Skills** in `.claude/skills/`: `hallmark` (design and lint), `ui-ux-pro-max` (reference), `motion` (Motion AI Kit).
 - **Agent** in `.claude/agents/`: `motion-reviewer`.
 - **Motion MCP server** in `.mcp.json` (`https://mcp.motion.dev`). Claude Code asks once to trust it. It should connect in a new session; it was blocked mid-session in the last one.
-- **Motion package:** `motion` in `package.json`; the site does not use it yet.
+- **Animation packages:** `motion` and `gsap` (3.15.1, pinned; includes every plugin, such as ScrollTrigger and SplitText) in `package.json`. The site uses neither yet. The site has no bundler, so to use one, copy the needed files from `node_modules/gsap/dist/` into `site/` (or load them from a CDN at the exact version).
 - **Running the Hallmark render checks in the cloud container:**
   - Install `puppeteer-core` in the scratchpad and point `HALLMARK_PUPPETEER` at it.
   - Point `CHROME_PATH` at a wrapper that runs `/opt/pw-browsers/chromium-1243/chrome-linux64/chrome --no-sandbox`.
