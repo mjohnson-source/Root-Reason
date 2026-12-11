@@ -26,7 +26,7 @@ Governing triad: Deep Navy, Warm Ivory, Soft Gold.
 - Section and page heads: Noto Serif
 - Pull quotes: Noto Serif Italic
 - Body: Inter or a clean sans, restrained, never competing with heads
-- Labels in the guide: Inter SemiBold spaced caps (conflicts with Hallmark Floor 9; decision pending with client)
+- Labels: the client's brief says "Reserve spaced capitals for short labels", so short labels may be spaced caps (client direction overrides Hallmark Floor 9; waive 67 on the record)
 
 ## Motifs (structural marks, never clip art)
 Root-light emblem (the logo), celestial arcs, overlapping jewel-tone circles (covers and drama only),
@@ -44,6 +44,14 @@ Short declarations after longer layered sentences. Every sentence authored.
 Avoid: unlock your potential, level up, stand out online, elevate your presence, game-changing, disruptive, hustle.
 Never make AI the hero. Never lead with aesthetics before identity. Never call it simply personal branding.
 
+## Offering (from the client's brief)
+- Root & Reason is Morris Johnson's discernment studio.
+- The Experience: a customizable reflective gathering designed around a host's purpose, facilitated by a Root & Reason representative.
+- The New Year vision boarding gathering is one illustrative example; its winter palette and the "This is the Year of the Extra Chair" board belong to that example only.
+- Hero: "What brings your people together?" Primary action "Plan a gathering", secondary "Explore a sample gathering".
+- Inquiry email: rootandreasoninfo@gmail.com
+- Build target: this GitHub repo (the client said to ignore the Base44 project).
+
 ## Pending
-- The client's comprehensive site prompt and final copy (coming next).
-- How "The Experience" (facilitated gatherings, per README) relates to the studio's disciplines.
+- The client's final site copy (coming next).
+- The Extra Chair board image, documentary photographs, inquiry form destination and hosting.
