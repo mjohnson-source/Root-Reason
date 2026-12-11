@@ -1,0 +1,14 @@
+{
+  "design_md": null,
+  "brand_spec": null,
+  "framework": null,
+  "tokens": null,
+  "fonts": null,
+  "product_capture": null,
+  "inspo_mcp": false,
+  "together_api_key": false,
+  "real": ["name: Root & Reason | The Experience", "hosts shape a reflective gathering with the studio around a question that matters to their group", "a Root & Reason representative facilitates each gathering"],
+  "sources": ["README.md:2"],
+  "preserved": [],
+  "introduced": ["static HTML/CSS site", "tokens.css", "base.css"]
+}
