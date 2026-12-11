@@ -1,0 +1,49 @@
+# Root & Reason brand spec (for Hallmark)
+
+Source: the client's "Root & Reason Digital Style Guide" (Grimoire Refined), 66 pages, supplied 2026-12-11.
+This file overrides any dealt Hallmark theme. Never theme this brand from memory.
+
+## Direction
+- A luxury editorial field manual: mystical in atmosphere, disciplined in structure, human in imagery, exact in instruction.
+- The client asked for a lux / premium outcome and gave creative licence.
+- Luxury is built through restraint: fewer elements, larger margins, strong contrast between display serif, supporting serif and body sans.
+- Empty space is not unfinished space.
+
+## Palette (exact, do not approximate)
+Governing triad: Deep Navy, Warm Ivory, Soft Gold.
+- Deep Navy #0D1B2A: primary dark field, section breaks, authority panels
+- Warm Ivory #F6F3EC: primary page and reading surface
+- Soft Gold #C8A96A: sacred detail, dividers, rulework, emphasis
+- Parchment #EDE8DC: panels, cards, inset boxes
+- Charcoal #2B2825: body text on light
+- Muted Bronze #8B6F47: rulework, callouts, ornament
+- Deep Brown #4A3728: alternate dark pages
+- Supporting jewels, sparingly and never as long-form backgrounds, never all at once:
+  Dusty Teal #2F5F63, Muted Plum #5E2D4D, Moss Green #4A5B38
+
+## Type
+- Display: Noto Serif or a Playfair-style display serif (hero 54 to 92pt)
+- Section and page heads: Noto Serif
+- Pull quotes: Noto Serif Italic
+- Body: Inter or a clean sans, restrained, never competing with heads
+- Labels in the guide: Inter SemiBold spaced caps (conflicts with Hallmark Floor 9; decision pending with client)
+
+## Motifs (structural marks, never clip art)
+Root-light emblem (the logo), celestial arcs, overlapping jewel-tone circles (covers and drama only),
+arched window (threshold), fine gold dividers and borders, small stars and sparks, subtle root linework.
+
+## Imagery
+Documentary images of culturally diverse thoughtful professionals; natural light, warm interiors, notebooks, tables,
+books, windows, hands writing, collaborative tables. Warm, editorial, slightly cinematic, soft contrast, restrained
+saturation, subtle grain; inside clean rectangles or bordered panels. Avoid stock poses, sterile offices, laptop
+cliches, gradients, cartoons, overly religious imagery.
+
+## Voice
+Reflective not vague; warm not sentimental; rigorous not clinical; literary not decorative; quietly powerful.
+Short declarations after longer layered sentences. Every sentence authored.
+Avoid: unlock your potential, level up, stand out online, elevate your presence, game-changing, disruptive, hustle.
+Never make AI the hero. Never lead with aesthetics before identity. Never call it simply personal branding.
+
+## Pending
+- The client's comprehensive site prompt and final copy (coming next).
+- How "The Experience" (facilitated gatherings, per README) relates to the studio's disciplines.
