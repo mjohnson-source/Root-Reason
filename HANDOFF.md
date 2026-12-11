@@ -11,7 +11,7 @@ Read this first in a new session, then `.hallmark/brand-spec.md`.
 ## 2026-12 redesign (depth and motion)
 - New hero: Noto Serif Display headline, a generated celestial field turning behind the animated emblem, a looping light video, pointer tilt and scroll depth. Motion in `site/motion.js` (GSAP + Lenis from `site/vendor/`). See design.md section 6.
 - Generated with Artlist (2,225 credits, approved by the client): `site/assets/hero/` (sky, roots, light loop), five HD plates in `site/assets/cover-art/hd/`, two photographs in `site/assets/photos/` that replace the Wikimedia stand-ins.
-- The sample section now shows the Base44 participant app as "The companion app", a six-phase timeline that links to the published app. **That copy is a draft and needs the client's approval.** The phases come from the app itself (read only; the app was not changed).
+- The sample section now shows the Base44 participant app as "The companion app", a six-phase timeline that links to the published app. The client approved that copy on 2026-12-11. The phases come from the app itself (read only; the app was not changed).
 - **Multi-page split (client's request):** the long scroll was too long. The landing page now stands alone: the hero plus four numbered doors. Each page ends with a "Next" band to the following page.
 - **Gathering page animation:** `site/assets/gathering/` holds a 10s draw-on film (the Rooted Horizon plate drawing itself, Kling 4.0) that hands over to an 8s breathing loop (Kling 3.0), as MP4 and WebM, plus the finished still for reduced motion, data saver and no-JS. Logic in `motion.js` block 2b.
 - **Richer photographs** (second Artlist batch, 4,650 credits approved by the client): `gathering-table` (Experience), `card-exchange` (Gathering), `room-dusk` (About), `invitation` (Plan) in `site/assets/photos/`. They are AI-generated; the group photo shows generated people, not real guests. The two older photos were removed.
@@ -37,13 +37,12 @@ Read this first in a new session, then `.hallmark/brand-spec.md`.
 - Not verified: real Netlify delivery to the inbox, and the companion app link (the sandbox blocks the base44.app host, so the app was read from its source, not seen).
 
 ## Waiting on the client
-1. **Approval of the companion app timeline copy** on the gathering page (draft).
-2. **The studio's own photographs**, if wanted, to replace the generated ones.
-3. **Netlify setup:**
+1. **The studio's own photographs**, if wanted, to replace the generated ones.
+2. **Netlify setup:**
    - Turn on form detection.
    - Add an email notification to rootandreasoninfo@gmail.com.
    - Send one test inquiry and confirm it arrives.
-4. **Confirm the one added line:** the form hint "If you are still working that out, say so. That is a fine place to begin."
+3. **Confirm the one added line:** the form hint "If you are still working that out, say so. That is a fine place to begin."
 
 ## Suggested next steps
 - **`design.md` is written** (repo root): the portable design system for the Base44 app and other assets. Keep it in step with `site/styles.css`.
