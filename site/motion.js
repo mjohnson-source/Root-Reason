@@ -177,6 +177,18 @@
     gsap.from(timeline.children, { autoAlpha: 0, y: 30, duration: 1.1, ease, stagger: 0.1, scrollTrigger: { trigger: timeline, start: 'top 85%', once: true } });
   }
 
+  // 7b. The sample, step by step: phones rise in turn, and each thread draws from the app to the board.
+  const journey = document.querySelector('[data-journey]');
+  if (journey) {
+    gsap.from(journey.querySelectorAll('.phone'), { autoAlpha: 0, y: 70, rotate: (i) => [-3, 0, 3][i] || 0, duration: 1.4, ease, stagger: 0.18, scrollTrigger: { trigger: journey, start: 'top 80%', once: true } });
+  }
+  document.querySelectorAll('[data-threads] .thread').forEach((li) => {
+    const tl = gsap.timeline({ scrollTrigger: { trigger: li, start: 'top 82%', once: true } });
+    tl.from(li.querySelector('.thread__from'), { autoAlpha: 0, x: -30, duration: 0.9, ease })
+      .from(li.querySelector('.thread__line'), { scale: 0, duration: 0.8, ease: 'power2.inOut' }, '-=0.3')
+      .from(li.querySelector('.thread__to'), { autoAlpha: 0, scale: 0.92, duration: 0.9, ease }, '-=0.2');
+  });
+
   // Fonts change line breaks; measure again once they're in.
   document.fonts?.ready.then(() => ScrollTrigger.refresh());
 })();
