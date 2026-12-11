@@ -47,7 +47,7 @@ Never make AI the hero. Never lead with aesthetics before identity. Never call i
 ## Offering (from the client's brief)
 - Root & Reason is Morris Johnson's discernment studio.
 - The Experience: a customizable reflective gathering designed around a host's purpose, facilitated by a Root & Reason representative.
-- The New Year vision boarding gathering is one illustrative example; its winter palette and the "This is the Year of the Extra Chair" board belong to that example only.
+- The New Year vision boarding gathering is one illustrative example; its winter palette and the "This is the Year of the First Envelope" board belong to that example only.
 - Hero: "What brings your people together?" Primary action "Plan a gathering", secondary "Explore a sample gathering".
 - Inquiry email: rootandreasoninfo@gmail.com
 - Build target: this GitHub repo. It is a new asset that sets the direction for every associated asset, including the existing
@@ -56,4 +56,4 @@ Never make AI the hero. Never lead with aesthetics before identity. Never call i
 
 ## Pending
 - The client's final site copy (coming next).
-- The Extra Chair board image, documentary photographs, inquiry form destination and hosting.
+- Documentary photographs, inquiry form destination and hosting.

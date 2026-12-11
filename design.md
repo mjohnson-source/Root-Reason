@@ -100,14 +100,16 @@ If the target can't use `color-mix` (some app builders and email clients can't),
 ## 3. Type
 
 **Families** (Google Fonts):
-- Noto Serif: 400 and 500, plus 400 italic.
+- Noto Serif Display: 300 and 400, plus italics. For `h1` and `h2` only: the display cut of the same family, with finer contrast at large sizes.
+- Noto Serif: 400 and 500, plus 400 italic. For `h3`, pull quotes, numerals and every smaller serif setting.
 - Inter: 400, 500 and 600.
 
 ```html
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif:ital,wght@0,400;0,500;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+Display:ital,wght@0,300;0,400;1,300;1,400&family=Noto+Serif:ital,wght@0,400;0,500;1,400&display=swap">
 ```
 
 ```css
+--font-headline: "Noto Serif Display", "Noto Serif", "Iowan Old Style", Georgia, serif; /* h1, h2 */
 --font-display: "Noto Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
 --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
 ```
@@ -116,9 +118,9 @@ If the target can't use `color-mix` (some app builders and email clients can't),
 
 | Token | Value | Used for |
 |---|---|---|
-| `--text-display` | `clamp(2.625rem, 1.55rem + 4.3vw, 5.125rem)` | Hero `h1` (42 to 82px) |
+| `--text-display` | `clamp(2.875rem, 1.3rem + 5.4vw, 6.5rem)` | Hero `h1` (46 to 104px) |
 | `--text-display-s` | `clamp(2.125rem, 1.4rem + 2.9vw, 3.75rem)` | Large numerals, statement quotes, thank-you `h1` |
-| `--text-section` | `clamp(2rem, 1.45rem + 2.2vw, 3.25rem)` | Section `h2` |
+| `--text-section` | `clamp(2.25rem, 1.35rem + 3.4vw, 4.25rem)` | Section `h2` (36 to 68px) |
 | `--text-title` | `clamp(1.3125rem, 1.15rem + 0.55vw, 1.5625rem)` | `h3`, italic table answers, form intro |
 | `--text-lead` | `clamp(1.125rem, 1.02rem + 0.42vw, 1.3125rem)` | Lead paragraphs |
 | `--text-md` | `1.0625rem` (17px) | Body |
@@ -127,15 +129,15 @@ If the target can't use `color-mix` (some app builders and email clients can't),
 
 | Token | Value |
 |---|---|
-| `--leading-display` | 1.06 |
+| `--leading-display` | 0.98 (`h2` uses 1.04) |
 | `--leading-head` | 1.12 |
 | `--leading-body` | 1.62 |
-| `--tracking-display` | -0.012em |
+| `--tracking-display` | -0.022em |
 | `--tracking-label` | 0.16em (wordmark-style labels only) |
 | `--measure` | 62ch |
 
 ### Rules
-- **Headings** (`h1`, `h2` and `h3`): Noto Serif 400, never bold. Wrap with `text-wrap: balance`. Keep `h1` to about 12ch and section `h2` to about 20ch.
+- **Headings:** `h1` and `h2` in Noto Serif Display 300; `h3` in Noto Serif 400. Never bold. One word of the hero `h1` may be set in italic gold-soft ("*together?*"). Wrap with `text-wrap: balance`. Keep `h1` to about 12ch and section `h2` to about 20ch.
 - **Body:** Inter 400 at 17px with 1.62 leading. Paragraphs use `text-wrap: pretty`.
 - **Emphasis and pull quotes:** Noto Serif *italic*. This covers closing lines, quoted questions and the footer line. Don't use bold for emphasis.
 - **Labels and buttons:** Inter 500, sentence case.
@@ -177,7 +179,10 @@ If the target can't use `color-mix` (some app builders and email clients can't),
 | 40rem | Tables restack as rows |
 | 27rem | The nav wordmark hides |
 
-### Section rhythm (the order the site uses)
+### Pages (since 2026-12)
+The landing page (`/`) is the hero alone, with four numbered doors along its foot: The Experience, One gathering up close, About, Plan a gathering. It should fit one screen on a laptop. Every inner page opens with a navy page head (headline left, a plate or photograph right) and closes with an ivory "Next" band linking to the following page, then the navy footer. The gathering page head is full height and plays the draw-on film.
+
+### Section rhythm (within a page)
 1. Navy hero
 2. Ivory
 3. Parchment
@@ -205,7 +210,7 @@ Rules:
 | `--radius-control` | 2px | Buttons and inputs. Nearly square: precise, not soft |
 | `--radius-arch` | `999px 999px 0 0` | The arched window: photographs and the threshold motif |
 | `--rule-hair` | 1px | All rules and borders |
-| `--shadow-lift` | navy at 12% and 45%, long and soft | Use rarely; the system is flat by default |
+| `--shadow-lift` | navy at 12% and 45%, long and soft | The form panel and the medallions only |
 
 ### Rulework
 Structure comes from hairlines, not boxes:
@@ -216,6 +221,8 @@ Structure comes from hairlines, not boxes:
 | Soft | `--color-rule` | Between items |
 | On navy | `--color-rule-navy` | All rules on navy fields |
 | Accent | `--color-gold` | Panels (2px top border), statement quotes (1px left border), caption leaders |
+
+**Depth** comes from light and layers, not from boxes: a faint grain on every navy field, a soft gold glow behind the hero emblem, art that moves inside its frame, and one lifted panel (the form).
 
 **Avoid:**
 - Cards with shadows.
@@ -236,14 +243,28 @@ Structure comes from hairlines, not boxes:
 --dur-long: 420ms;   /* the gold underline drawing on the invitation button */
 ```
 
-- Motion is slow and quiet.
-- Nothing bounces, and nothing moves on scroll.
-- Labels never shift on hover.
-- **The site doesn't use the `motion` package yet.** It is installed in `package.json`.
-- **Under `prefers-reduced-motion: reduce`:**
-  - Every animation is off, and so is the gold underline drawing on the invitation button. Short colour transitions stay.
-  - Smooth scrolling is off.
-  - The logo shows finished.
+- Motion is slow and quiet: long `expo.out` settles, nothing bounces, labels never shift on hover.
+- **Since the 2026-12 redesign the page moves on scroll,** at the client's request for dimension and movement. `site/motion.js` drives it with GSAP 3.15.1 (ScrollTrigger, SplitText) and Lenis 1.3.30, copied into `site/vendor/` (the site has no bundler).
+
+| Pattern | Where | What happens |
+|---|---|---|
+| Smooth scroll | Whole page | Lenis, on GSAP's ticker; anchor links glide |
+| Line reveal | Every `[data-split]` heading | SplitText masks each line; lines rise 115% with a 0.1s stagger |
+| Rise | `[data-rise]`, `[data-stagger]` children, columns, steps, table rows | Fade up 28 to 48px over 1.1 to 1.3s, once |
+| Hero entrance | Hero | Headline lines, then lead, aside and actions; the celestial field scales in as the sun rises; the horizon rule draws |
+| Hero depth | Hero, on scroll | The text lifts and dims, the emblem eases back, the field and the light drift at their own pace |
+| Hero tilt | Emblem, fine pointers only | Up to 8° toward the cursor; the field and light drift the other way |
+| Turning sky | Celestial field behind the emblem | One turn every 240s, centred on the sun |
+| Parallax in frames | Medallion plates, arched photographs, the sample plate | The art moves inside its frame |
+| Drawing lines | How it works, the companion timeline | A gold line scrubs across with scroll |
+| Gathering film | Gathering page head | The Rooted Horizon plate draws itself (10s video), then cross-fades into an 8s breathing loop; paused off screen. Reduced motion, data saver, no JS or a refused autoplay show the finished still |
+| Doors | Landing page | A gold hairline draws across the top of each door on hover or focus |
+| Next band | Foot of each inner page | The link's gold underline grows and its arrow lengthens on hover |
+| Nav | Sticky | Transparent over the hero, navy glass after 24px, hides while reading down, returns on the way up; a gold hairline shows reading progress |
+
+- **Under `prefers-reduced-motion: reduce`:** `motion.js` stops before any of the above (nav state only), the light video is removed, the sky doesn't turn, the logo shows finished and photographs sit still. Everything is visible at once.
+- **With scripting off** nothing is hidden: the pre-reveal state is set only once `motion.js` has started.
+- **The light video** (`assets/hero/light.mp4`, 8s, 105 KB) loads only when motion is allowed and the visitor isn't saving data, and pauses off screen.
 
 ### The logo animation (hero signature, about 4.2s)
 
@@ -268,12 +289,9 @@ Structure comes from hairlines, not boxes:
 | 3 | Roots | 1700ms | 1850ms | `--ease-in-out` | Grow outward: `clip-path: circle(0% → 48% at 49.1% 49%)` |
 | 4 | Wordmark | 900ms | 3300ms | `--ease-out` | Fades up 6px |
 
-**Behind the emblem.** Three concentric hairline arcs in `--color-rule-navy` sit behind it:
-- radius 300, solid
-- radius 390, dotted (`2 9`)
-- radius 480, solid
+**Behind the emblem.** On the site, a generated celestial field (`assets/hero/sky.webp`, 3200px, transparent) sits behind the emblem at 400% of its width, its ring centred on the emblem's centre so the sun rises into it. It fades out at the edges with a radial mask and turns once every 240s.
 
-The arcs are centred on the same point, at 205% of the emblem's width and 75% opacity.
+Where that field can't be used (print, the Base44 app), use three concentric hairline arcs in `--color-rule-navy` centred on the same point, at 205% of the emblem's width and 75% opacity: radius 300 solid, radius 390 dotted (`2 9`), radius 480 solid.
 
 **To reuse the animation elsewhere:**
 - Copy the markup and the `.emblem` CSS from the site; it is CSS only.
@@ -403,6 +421,10 @@ Each component below exists in `site/styles.css`. The class names and their stat
 - Subtle grain.
 - Always inside an arch, a clean rectangle or a bordered panel.
 
+**On the site now (generated, 2026-12):** a group in conversation around a candlelit table (`assets/photos/gathering-table.webp`, Experience), two hands passing a handwritten card (`card-exchange.webp`, Gathering), a long table under an arched window at dusk (`room-dusk.webp`, About), and an open notebook with a fountain pen and candle on linen (`invitation.webp`, Plan). Each has a 900px copy. Swap in the studio's own photographs when they arrive.
+
+**The sample board:** the client's "This is the Year of the First Envelope" collage (`assets/board/first-envelope.webp`, 4:3). It belongs to the New Year example only.
+
 **Avoid:**
 - Stock poses.
 - Sterile offices.
@@ -421,7 +443,75 @@ Each component below exists in `site/styles.css`. The class names and their stat
 
 ---
 
-## 9. Voice
+## 9. Cover art
+
+Ten illustrated plates from the client's cover set: gold linework on a dark navy field, each grown from the same root system. They are the illustrated counterpart to the logo. Use them on covers, section openers, slides and print, one plate per surface.
+
+**Files** live in `site/assets/cover-art/`, in three variants that share each plate's canvas, so they line up exactly:
+
+| Variant | Path | Use |
+|---|---|---|
+| Original navy | `original-navy/<slug>.png` | The default. The artwork pixel for pixel, on its own navy field |
+| Transparent | `transparent/<slug>.png` | Gold detail only, for layering over a navy surface of your own |
+| Motion layers | `motion-layers/<slug>/upper.png` and `roots.png` | Two layers for animation: the symbol above, the roots below. Four plates only |
+
+`preview.png` in the same folder shows all ten together, and `USAGE.txt` holds the client's notes on the files.
+
+### The plates
+
+| Plate | Slug | Native size (px) | Motif | Motion layers |
+|---|---|---|---|---|
+| Root Light | `root-light` | 389 × 347 | A half sun on the horizon with rays, over roots. The plate the logo comes from | Yes |
+| Rooted Compass | `rooted-compass` | 326 × 417 | A compass star inside concentric rings | Yes |
+| Tree of Discernment | `tree-of-discernment` | 369 × 431 | A leafed tree above a half-lit moon | Yes |
+| Rooted Horizon | `rooted-horizon` | 321 × 363 | A star at the centre of a full burst of rays | No |
+| Rooted Pen | `rooted-pen` | 377 × 390 | A fountain pen nib between laurel sprigs | No |
+| Studio Constellation | `studio-constellation` | 482 × 508 | Five linked roundels (mind, document, books, gear, shield) | No |
+| Document Collection | `document-collection` | 449 × 474 | Three overlapping documents, one with a compass star | No |
+| Drafting Table | `drafting-table` | 371 × 474 | A drafting sheet with charts, and a pen | No |
+| Book and Compass | `book-and-compass` | 333 × 345 | An open book under a drafting compass | No |
+| Celestial Seal | `celestial-seal` | 361 × 367 | A four-point star inside a ring of rays | Yes |
+
+### Rules
+- **Size.** The plates are small (about 320 to 480px wide). Show them at their native size or smaller. Upscaling adds no detail, so for a full-page cover, a slide background or print, ask the client for the original artwork rather than enlarging a plate.
+- **Field colour.** The plates' navy is darker than the site's: about `#020F20`, against `--color-navy` `#0D1B2A`. Don't drop an original navy plate onto a `--color-navy` field, because the edge of the plate shows. Either:
+  - place the transparent plate on `--color-navy`; or
+  - set the original navy plate inside a gold hairline frame or an `.arch`, so the change of field reads as deliberate.
+- **Transparent plates** are made for a dark field. On ivory or parchment the gold loses contrast and the edges look rough, so don't use them on light surfaces.
+- **One plate at a time.** One plate per cover, slide or section. Don't tile them into an icon grid; the full set appears together only on a contents or index page.
+- **Match the plate to the moment:**
+  - Root Light: the opening, welcome and title cover.
+  - Rooted Compass, Book and Compass: direction, purpose, the question at the centre of a gathering.
+  - Tree of Discernment: reflection, choices, the conversation itself.
+  - Rooted Horizon, Celestial Seal: closings, commitments, a new season.
+  - Rooted Pen, Document Collection, Drafting Table: writing, the take-home materials, planning.
+  - Studio Constellation: how the studio and its facilitators work together.
+- **Don't recolour them,** crop through the roots, or add jewel tones inside a plate. The roots are what ties the set to the logo.
+
+### HD plates (generated 2026-12)
+Five new high-resolution plates in the same visual language, drawn fresh (not upscaled) with Artlist (Nano Banana 3) using Root Light as the style reference. Transparent backgrounds, so they sit on `--color-navy` with no field mismatch.
+
+| Plate | File | Used on the site |
+|---|---|---|
+| Rooted Compass | `hd/rooted-compass.webp` | Two ways to host |
+| Rooted Pen | `hd/rooted-pen.webp` | How it works |
+| Rooted Horizon | `hd/rooted-horizon.webp` | One gathering, up close |
+| Tree of Discernment | `hd/tree-of-discernment.webp` | Questions hosts ask |
+| Celestial Seal | `hd/celestial-seal.webp` | Plan a gathering |
+
+Each is 1600 × 2000 with an 800px copy. On light sections they sit inside a **medallion**: a navy arch with a gold hairline 12px outside it (`.medallion`). The originals above stay the reference for print and for any plate not yet redrawn.
+
+### Animating a plate
+- Stack `upper.png` and `roots.png` at the same coordinates and reveal each with a mask or `clip-path`, as the logo animation does (section 6): the symbol first, then the roots growing outward.
+- The split falls where the trunk meets the roots. The layers are not separated further, so individual branches and rays can't be animated on their own; that would need the client's original layered illustration.
+- Play it once, on a navy field. Under reduced motion, show the finished plate.
+
+### Source
+The plates come from the illustrated covers in the client's optimised PDF: Root Light p. 1, Rooted Compass p. 5, Tree of Discernment p. 10, Rooted Horizon p. 20, Rooted Pen p. 29, Studio Constellation p. 34, Document Collection p. 47, Drafting Table p. 53, Book and Compass p. 61, Celestial Seal p. 65.
+
+---
+
+## 10. Voice
 
 - Reflective, not vague.
 - Warm, not sentimental.
@@ -442,7 +532,7 @@ Each component below exists in `site/styles.css`. The class names and their stat
 
 ---
 
-## 10. Accessibility baseline
+## 11. Accessibility baseline
 
 Every asset must meet:
 - WCAG 2.2 AA contrast, using the pairs in section 2.
@@ -457,7 +547,7 @@ Every asset must meet:
 
 ---
 
-## 11. Adopting this in the Base44 app
+## 12. Adopting this in the Base44 app
 
 Only do this when the client asks. Until then, the Base44 app stays as it is.
 
@@ -475,7 +565,7 @@ Only do this when the client asks. Until then, the Base44 app stays as it is.
    - Use navy for the app header and one key moment, such as a welcome or the end of a gathering.
 4. **Controls.** Restyle buttons, inputs, radios and disclosures to the specifications in section 7, including every state.
 5. **Logo.** Use `mark-small` in the header. Use the animated emblem once, on the app's opening screen on navy, and include the reduced-motion fallback.
-6. **Example artwork.** The New Year winter palette and the "Extra Chair" board belong to that one example. Don't use them as app chrome.
+6. **Example artwork.** The New Year winter palette and the "First Envelope" board belong to that one example. Don't use them as app chrome.
 7. **Check before shipping:**
    - Contrast pairs.
    - Focus outlines.
