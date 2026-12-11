@@ -266,7 +266,12 @@ a:hover { text-decoration-thickness: 2px; }
 @media (max-width: 60rem) { .steps { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); } }
 
 /* One gathering, up close: the navy feature */
-.sample__head { display: grid; gap: var(--space-md); margin-bottom: var(--space-2xl); }
+.sample__head { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 1fr auto; column-gap: var(--space-xl); row-gap: var(--space-md); align-items: end; margin-bottom: var(--space-2xl); }
+.sample__head > :not(.sample__plate) { grid-column: 1; }
+.sample__head h2 { align-self: end; }
+/* Cover art plate: transparent variant only on --color-navy; shown at native size (321px) or smaller, never enlarged */
+.sample__plate { grid-column: 2; grid-row: 1 / span 2; align-self: center; width: clamp(7rem, 14vw, 11rem); height: auto; }
+@media (max-width: 40rem) { .sample__head { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; } .sample__plate { grid-column: 1; grid-row: auto; width: 6.5rem; } }
 .sample__head .lead { font-family: var(--font-display); font-style: italic; color: var(--color-gold-soft); }
 .sample__intro { grid-column: 1 / span 5; display: grid; gap: var(--space-lg); align-content: start; color: var(--color-on-navy-2); }
 .sample__intro p:first-child { font: 400 var(--text-lead)/1.5 var(--font-display); color: var(--color-ivory); }
