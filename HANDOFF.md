@@ -45,7 +45,7 @@ Read this first in a new session, then `.hallmark/brand-spec.md`.
 - **Skills** in `.claude/skills/`: `hallmark` (design and lint), `ui-ux-pro-max` (reference), `motion` (Motion AI Kit).
 - **Agent** in `.claude/agents/`: `motion-reviewer`.
 - **Motion MCP server** in `.mcp.json` (`https://mcp.motion.dev`). Claude Code asks once to trust it. It should connect in a new session; it was blocked mid-session in the last one.
-- **Animation packages:** `motion` and `gsap` (3.15.1, pinned; includes every plugin, such as ScrollTrigger and SplitText) in `package.json`. The site uses neither yet. The site has no bundler, so to use one, copy the needed files from `node_modules/gsap/dist/` into `site/` (or load them from a CDN at the exact version).
+- **Animation packages:** `motion`, `gsap` (3.15.1, pinned; includes every plugin, such as ScrollTrigger and SplitText) and `lenis` (1.3.30, pinned; smooth scrolling, from darkroomengineering/lenis) in `package.json`. The site uses none of them yet. The site has no bundler, so to use one, copy the needed files from its `node_modules/<package>/dist/` folder into `site/` (or load them from a CDN at the exact version).
 - **Running the Hallmark render checks in the cloud container:**
   - Install `puppeteer-core` in the scratchpad and point `HALLMARK_PUPPETEER` at it.
   - Point `CHROME_PATH` at a wrapper that runs `/opt/pw-browsers/chromium-1243/chrome-linux64/chrome --no-sandbox`.
